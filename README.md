@@ -1,6 +1,6 @@
 # Saigon Sidewalk
 
-A small creative studio in Vietnam. 3D props, booths you can walk through, software and films.
+A small creative studio in Vietnam. 3D props, booths you can walk through, websites, software and films.
 
 https://h2sheart2stage-netizen.github.io/saigon-sidewalk/
 

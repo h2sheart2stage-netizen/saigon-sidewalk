@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en" class="khong-san">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>40/4: no such house · Saigon Sidewalk</title>
+<meta name="description" content="No such house in this alley. Hẻm này không có nhà đó.">
+<meta property="og:title" content="40/4: no such house · Saigon Sidewalk">
+<meta property="og:image" content="https://h2sheart2stage-netizen.github.io/saigon-sidewalk/assets/share-en.jpg">
+<meta name="theme-color" content="#a89c8a">
+<link rel="icon" href="https://h2sheart2stage-netizen.github.io/saigon-sidewalk/assets/icon.svg" type="image/svg+xml">
+<link rel="preload" href="https://h2sheart2stage-netizen.github.io/saigon-sidewalk/assets/bricolage.woff" as="font" type="font/woff" crossorigin>
+<link rel="stylesheet" href="https://h2sheart2stage-netizen.github.io/saigon-sidewalk/assets/site.css">
+<style>
+.lac { min-height: 100svh; padding: 26px var(--le) 48px; display: grid; grid-template-rows: auto 1fr; }
+.lac .ten { justify-self: start; }
+.lac main { align-self: center; padding: 32px 0; max-width: 1360px; width: 100%; margin: 0 auto; }
+.lac h1 img { width: min(100%, 620px); height: auto; margin: 0 0 clamp(20px, 3vw, 40px) -10px; }
+.hai { display: grid; grid-template-columns: 1fr 1fr; gap: 44px 72px; }
+.lac h2 { font-size: clamp(30px, 3.4vw, 50px); line-height: 1.05; }
+.lac p { margin-top: 16px; max-width: 30em; font-size: 20px; text-wrap: pretty; }
+.lac .hoi { font-weight: 750; overflow-wrap: anywhere; }
+.vi-truoc [lang="vi"] { order: -1; }
+@media (max-width: 900px) { .hai { grid-template-columns: 1fr; } .lac { padding-top: 18px; } .lac p { font-size: 18px; } }
+</style>
+</head>
+<body>
+<div class="trang lac">
+<a class="ten" href="https://h2sheart2stage-netizen.github.io/saigon-sidewalk/" aria-label="Saigon Sidewalk"><img src="https://h2sheart2stage-netizen.github.io/saigon-sidewalk/assets/logo.svg" width="164" height="52" alt=""></a>
+<main>
+<h1><img src="https://h2sheart2stage-netizen.github.io/saigon-sidewalk/assets/404-chalk.webp" width="1240" height="560" alt="40/4"></h1>
+<div class="hai" id="hai">
+<section lang="en">
+<h2>No such house in this alley.</h2>
+<p>Number 40, slash 4: that’s house 4, down alley 40. Some addresses in Saigon have six slashes, and you still get there by asking. We asked for yours all along the alley. Nobody knew it.</p>
+<p class="hoi" data-noi=" slash " hidden>You asked for: <span></span></p>
+<p class="hang-nut"><a class="nut" href="https://h2sheart2stage-netizen.github.io/saigon-sidewalk/">Back to the street</a><a class="lien" href="mailto:saigonsidewalk@gmail.com?subject=Looking%20for%20a%20page">Ask us the way</a></p>
+</section>
+<section lang="vi">
+<h2>Hẻm này không có nhà đó.</h2>
+<p>Bốn mươi xẹc bốn, là nhà số 4 trong hẻm 40. Sài Gòn có nhà tới sáu xẹc, hỏi thăm riết rồi cũng tới. Địa chỉ bạn gõ thì tụi mình hỏi hết hẻm rồi, chưa ai nghe qua.</p>
+<p class="hoi" data-noi=" xẹc " hidden>Bạn hỏi nhà: <span></span></p>
+<p class="hang-nut"><a class="nut" href="https://h2sheart2stage-netizen.github.io/saigon-sidewalk/vi/">Về đầu hẻm</a><a class="lien" href="mailto:saigonsidewalk@gmail.com?subject=H%E1%BB%8Fi%20%C4%91%C6%B0%E1%BB%9Dng">Nhắn hỏi đường</a></p>
+</section>
+</div>
+</main>
+</div>
+<script>
+( function () {
+var d = location.pathname; try { d = decodeURIComponent( d ); } catch ( e ) {}
+var m = d.split( '/' ).filter( Boolean ); if ( m[ 0 ] === 'saigon-sidewalk' ) m.shift();
+if ( m[ 0 ] === 'vi' ) document.getElementById( 'hai' ).className = 'hai vi-truoc';
+if ( ! m.length ) return;
+document.querySelectorAll( '[data-noi]' ).forEach( function ( p ) { var t = m.join( p.dataset.noi ); p.querySelector( 'span' ).textContent = t.length > 90 ? t.slice( 0, 88 ) + '…' : t; p.hidden = false; } );
+} )();
+</script>
+</body>
+</html>
